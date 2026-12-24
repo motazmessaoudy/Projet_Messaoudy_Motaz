@@ -54,3 +54,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()# Mise a jour PGCD/PPCM
+# Cas particuliers: 0 et negatifs
